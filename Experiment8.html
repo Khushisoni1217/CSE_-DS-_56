@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Layout</title>
+
+    <style>
+        .float {
+            background: lightblue;
+            width: 200px;
+        }
+
+        .float p {
+            float: left;
+            margin: 15px 25px;
+        }
+
+        .clear {
+            clear: both;
+        }
+
+        .inline {
+            display: inline-block;
+            background: lightgreen;
+            padding: 20px;
+        }
+
+        .container {
+            display: flex;
+            gap: 10px;
+        }
+
+        .box {
+            background: orange;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Float Layout</h2>
+    <div class="float">
+        <p>Box 1</p>
+        <p>Box 2</p>
+        <div class="clear"></div>
+    </div>
+
+    <h2>Inline Block Layout</h2>
+    <div class="inline">Box 1</div>
+    <div class="inline">Box 2</div>
+
+    <h2>Flexbox Layout</h2>
+    <div class="container">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+    </div>
+
+</body>
+</html>

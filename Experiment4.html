@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+</head>
+<body>
+
+    <h2>Student Registration Form</h2>
+
+    <form>
+
+        <label>Full Name</label>
+        <input type="text" name="name"
+        placeholder="Enter your name"
+        required minlength="3" maxlength="30">
+        <br><br>
+
+        <label>Email</label>
+        <input type="email" name="email"
+        placeholder="Enter your email"
+        required>
+        <br><br>
+
+        <label>Password</label>
+        <input type="password" name="password"
+        required minlength="8">
+        <br><br>
+
+       
+
+        <label>Course</label>
+        <select required>
+            <option value="">Select Course</option>
+            <option>B.Tech</option>
+            <option>BCA</option>
+            <option>MCA</option>
+        </select>
+        <br><br>
+
+       
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+
+    </form>
+
+</body>
+</html>

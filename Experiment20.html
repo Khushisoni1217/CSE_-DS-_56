@@ -1,0 +1,47 @@
+<html>
+<body>
+
+<?php
+
+// If-else
+
+$age = 20;
+
+if($age >= 18)
+{
+    echo "Eligible to vote<br>";
+}
+else
+{
+    echo "Not eligible to vote<br>";
+}
+
+// For loop
+
+for($i = 1; $i <= 5; $i++)
+{
+    echo $i . "<br>";
+}
+
+// Array
+
+$fruits = array("Apple", "Mango", "Banana");
+
+foreach($fruits as $fruit)
+{
+    echo $fruit . "<br>";
+}
+
+// Function
+
+function add($a, $b)
+{
+    return $a + $b;
+}
+
+echo "Sum = " . add(10, 20);
+
+?>
+
+</body>
+</html>

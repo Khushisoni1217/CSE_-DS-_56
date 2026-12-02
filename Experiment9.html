@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Advanced CSS</title>
+
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+        }
+
+        /* Rounded Corners */
+        .box1 {
+            background: lightblue;
+            padding: 30px;
+            margin: 20px;
+            border-radius: 20px;
+        }
+
+        /* Border Image */
+        .box2 {
+            padding: 30px;
+            margin: 20px;
+            border: 15px solid transparent;
+            border-image: url("border.png") 30 round;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Rounded Corners</h2>
+    <div class="box1">
+        This box has rounded corners.
+    </div>
+
+    <h2>Border Image</h2>
+    <div class="box2">
+        This box has an image border.
+    </div>
+
+</body>
+</html>
